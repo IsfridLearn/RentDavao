@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#FFF5F4F0</color>
+    <color name="on_ink">#FF171918</color>
+    <color name="page">#FF121312</color>
+    <color name="card">#FF1D1F1E</color>
+    <color name="text_primary">#FFEDECE7</color>
+    <color name="text_secondary">#FFA3A7A1</color>
+    <color name="outline">#FF2E302E</color>
+    <color name="photo_placeholder">#FF2A2C2A</color>
+    <color name="accent">#FF9DB0A5</color>
+    <color name="accent_soft">#FF2B332E</color>
+
+    <color name="search_bg">#FF2A2C2A</color>
+</resources>

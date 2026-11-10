@@ -1,0 +1,53 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+
+# Secrets and private configuration (never commit these)
+google-services.json
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*service-account*.json
+*-credentials.json
+credentials.json
+secrets.properties
+keystore.properties
+
+# Local data, dumps and logs
+*.log
+*.sql
+*.sqlite
+*.db
+*.dump
+*.bak
+
+# Build outputs
+*.apk
+*.aab
+*.hprof
+/app/release/
+.kotlin/
+
+# IDE and operating system files
+/.idea/
+Thumbs.db
+desktop.ini

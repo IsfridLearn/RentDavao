@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".main.MainActivity">
+
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/outline" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="66dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="6dp">
+
+        <LinearLayout
+            android:id="@+id/nav_home"
+            style="@style/Widget.RentDavao.NavItem"
+            android:contentDescription="@string/nav_home">
+
+            <ImageView
+                style="@style/Widget.RentDavao.NavIcon"
+                android:src="@drawable/ic_home" />
+
+            <TextView
+                style="@style/Widget.RentDavao.NavLabel"
+                android:text="@string/nav_home" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_browse"
+            style="@style/Widget.RentDavao.NavItem"
+            android:contentDescription="@string/nav_browse">
+
+            <ImageView
+                style="@style/Widget.RentDavao.NavIcon"
+                android:src="@drawable/ic_search" />
+
+            <TextView
+                style="@style/Widget.RentDavao.NavLabel"
+                android:text="@string/nav_browse" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/addButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/bg_circle_ink"
+            android:contentDescription="@string/add_listing"
+            android:padding="12dp"
+            android:src="@drawable/ic_add"
+            app:tint="@color/on_ink" />
+
+        <LinearLayout
+            android:id="@+id/nav_listings"
+            style="@style/Widget.RentDavao.NavItem"
+            android:contentDescription="@string/nav_listings">
+
+            <ImageView
+                style="@style/Widget.RentDavao.NavIcon"
+                android:src="@drawable/ic_list" />
+
+            <TextView
+                style="@style/Widget.RentDavao.NavLabel"
+                android:text="@string/nav_listings" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_profile"
+            style="@style/Widget.RentDavao.NavItem"
+            android:contentDescription="@string/nav_profile">
+
+            <ImageView
+                style="@style/Widget.RentDavao.NavIcon"
+                android:src="@drawable/ic_person" />
+
+            <TextView
+                style="@style/Widget.RentDavao.NavLabel"
+                android:text="@string/nav_profile" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

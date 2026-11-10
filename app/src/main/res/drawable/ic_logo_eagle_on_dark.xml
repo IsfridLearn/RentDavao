@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- RentDvo Facet Eagle for surfaces that are always brand_dark, such as the splash screen. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="107dp"
+    android:height="96dp"
+    android:viewportWidth="785"
+    android:viewportHeight="705">
+    <group
+        android:scaleX="0.92"
+        android:scaleY="0.92"
+        android:translateX="-39"
+        android:translateY="-90">
+        <path
+            android:fillColor="@color/brand_light"
+            android:strokeColor="@color/brand_dark"
+            android:strokeWidth="18"
+            android:strokeLineJoin="round"
+            android:pathData="M420,430L403,241L304,110L311,274ZM420,430L311,274L144,199L248,350ZM420,430L248,350L56,366L231,447ZM420,430L231,447L100,546L264,539ZM420,430L264,539L227,660L340,602ZM420,430L403,241L650,290L600,470ZM420,430L340,602L400,850L540,690L600,470ZM600,470L540,690L400,850L640,850ZM650,290L880,390L745,480ZM650,290L745,480L600,470ZM880,390L830,600L745,480ZM600,470L700,490L610,560Z" />
+        <path
+            android:fillColor="@color/brand_dark"
+            android:pathData="M478,340L580,368L500,398Z" />
+    </group>
+</vector>

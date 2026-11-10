@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android themed icons use only the shape, so the eye has to be a real cutout here. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <group
+        android:scaleX="0.782"
+        android:scaleY="0.782"
+        android:translateX="145.65"
+        android:translateY="136.3">
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M403,241L304,110L311,274L144,199L248,350L56,366L231,447L100,546L264,539L227,660L340,602L400,850L640,850L610,560L700,490L600,470L650,290ZM650,290L880,390L830,600L745,480L600,470ZM470,335L590,368L500,410Z" />
+    </group>
+</vector>

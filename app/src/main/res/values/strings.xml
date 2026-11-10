@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">RentDavao</string>
+    <string name="tagline">Rent anything in Davao</string>
+
+    <string name="action_skip">Skip</string>
+    <string name="action_next">Next</string>
+    <string name="action_get_started">Get started</string>
+    <string name="onboarding_tag_1">₱450/day</string>
+    <string name="onboarding_title_1">Why buy it once when you can rent it today?</string>
+    <string name="onboarding_body_1">Cameras, motorbikes, rooms, gowns, and tents from people around Davao.</string>
+    <string name="onboarding_tag_2">Available</string>
+    <string name="onboarding_title_2">Your idle stuff can earn its keep.</string>
+    <string name="onboarding_body_2">List what you own in a minute, set your price, and stay in charge.</string>
+    <string name="onboarding_tag_3">Call owner</string>
+    <string name="onboarding_title_3">Deal directly with the owner.</string>
+    <string name="onboarding_body_3">See who is renting it out, then call them yourself. No middleman.</string>
+
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Log in to find or list rentals near you.</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="action_login">Log in</string>
+    <string name="or">or</string>
+    <string name="action_google">Continue with Google</string>
+    <string name="no_account">New to RentDavao?</string>
+    <string name="action_create_account">Create an account</string>
+
+    <string name="register_title">Create your account</string>
+    <string name="register_subtitle">One account lets you rent items and list your own.</string>
+    <string name="label_full_name">Full name</string>
+    <string name="label_phone_optional">Phone number (optional)</string>
+    <string name="label_confirm_password">Confirm password</string>
+    <string name="action_register">Create account</string>
+    <string name="have_account">Already have an account?</string>
+
+    <string name="action_logout">Log out</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_browse">Browse</string>
+    <string name="nav_listings">My Listings</string>
+    <string name="nav_profile">Profile</string>
+    <string name="add_listing">Add a listing</string>
+
+    <string name="greeting_hi">Hi, %1$s</string>
+    <string name="home_tagline">Find, rent and enjoy</string>
+    <string name="banner_title">Got something sitting idle?</string>
+    <string name="banner_message">List it and start earning.</string>
+    <string name="action_see_all">See all</string>
+    <string name="label_pickup">Pickup</string>
+    <string name="label_availability">Availability</string>
+    <string name="price_amount">₱%1$s</string>
+    <string name="search_hint">What do you want to rent?</string>
+    <string name="filters">Filters</string>
+    <string name="section_new_offers">New offers</string>
+    <string name="price_tag">%1$s / %2$s</string>
+    <string name="add_favorite">Add to favorites</string>
+    <string name="remove_favorite">Remove from favorites</string>
+    <string name="empty_category_title">No rentals here yet</string>
+    <string name="empty_category_message">Nothing listed in this category yet. Be the first with the + button.</string>
+
+    <string name="browse_search_hint">Search by name or place</string>
+    <string name="empty_search_title">No matches found</string>
+    <string name="empty_search_message">Try another word or a different category.</string>
+    <string name="rental_details">Rental details</string>
+    <string name="section_description">About this rental</string>
+    <string name="listed_by">Listed by</string>
+    <string name="action_call_owner">Call owner</string>
+    <string name="no_contact_number">No number</string>
+    <string name="action_back">Back</string>
+
+    <string name="edit_listing">Edit listing</string>
+    <string name="photo_hint">Tap to add a photo</string>
+    <string name="label_title">Title</string>
+    <string name="label_description">Description</string>
+    <string name="label_category">Category</string>
+    <string name="label_price">Price (₱)</string>
+    <string name="label_period">Per</string>
+    <string name="label_location">Location in Davao</string>
+    <string name="label_contact">Contact number (optional)</string>
+    <string name="label_available">Available for rent</string>
+    <string name="action_publish">Publish listing</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="status_available">Available</string>
+    <string name="status_rented">Not available</string>
+    <string name="empty_my_listings_title">No listings yet</string>
+    <string name="empty_my_listings_message">Got something sitting idle? Tap + and start renting it out.</string>
+    <string name="delete_title">Delete this listing?</string>
+    <string name="delete_message">\"%1$s\" will be removed permanently.</string>
+    <string name="error_required">This field is required.</string>
+    <string name="error_price">Enter a price greater than 0.</string>
+    <string name="error_photo">That photo could not be used. Please choose another.</string>
+    <string name="error_photo_required">Please add a photo first.</string>
+    <string name="error_listing_load">Could not load this listing.</string>
+    <string name="error_listing_save">Could not save your listing. Please try again.</string>
+    <string name="error_listing_delete">Could not delete your listing. Please try again.</string>
+    <string name="error_listings_load">Could not load listings. Please try again.</string>
+
+    <string name="edit_profile">Edit profile</string>
+    <string name="no_phone">No phone number yet</string>
+    <string name="label_phone">Phone number</string>
+    <string name="action_save">Save changes</string>
+    <string name="error_profile_load">Could not load your profile. Please try again.</string>
+    <string name="error_profile_save">Could not save your changes. Please try again.</string>
+
+    <string name="error_invalid_email">Enter a valid email address.</string>
+    <string name="error_password_required">Enter your password.</string>
+    <string name="error_password_short">Use at least 6 characters.</string>
+    <string name="error_password_mismatch">The passwords don\'t match.</string>
+    <string name="error_name_required">Enter your full name.</string>
+    <string name="error_email_taken">This email already has an account.</string>
+    <string name="error_login_failed">Incorrect email or password.</string>
+    <string name="error_register_failed">Could not create your account. Please try again.</string>
+    <string name="error_google_failed">Google login failed. Please try again.</string>
+    <string name="error_no_internet">No internet connection. Please try again.</string>
+    <string name="error_profile_not_saved">Your account was created, but your profile could not be saved.</string>
+</resources>
